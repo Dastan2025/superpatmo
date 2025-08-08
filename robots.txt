@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Allow all pages except sensitive directories
+Disallow: /php/
+Disallow: /sql/
+Disallow: /.htaccess
+Disallow: /config.php
+Disallow: /backup/
+Disallow: /logs/
+
+# Sitemap
+Sitemap: https://patmogps.co.tz/sitemap.xml
